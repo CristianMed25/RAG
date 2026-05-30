@@ -1,0 +1,120 @@
+=============================================================================
+                          EL SISTEMA SOLAR A ESCALA
+=============================================================================
+
+MATERIA: Introducción a la astronomía
+FECHA: 10/09/2024
+INSTITUCIÓN: Universidad Nacional de Colombia - Facultad de Ciencias
+MIEMBROS DEL EQUIPO: 
+- Cristian Javier Medina Barrios
+- Diana Carolina Leguizamón Gómez
+
+=============================================================================
+I. INTRODUCCIÓN
+=============================================================================
+El Sistema Solar es tan inmenso que es difícil para los seres humanos comprender su magnitud. Para visualizar estas proporciones, este proyecto diseña un sistema a escala donde la reducción de tamaño de los cuerpos y distancias sea proporcional, permitiendo representarlo en un espacio limitado. 
+
+Selección de escala:
+Se eligió el campus de la Universidad Nacional de Colombia (UNAL) para facilitar la identificación de las proporciones en un espacio familiar. Las distancias del recorrido se midieron con Google Earth para asegurar que todo el Sistema Solar cupiera en los límites del campus.
+
+=============================================================================
+II. METODOLOGÍA: CÁLCULOS Y FACTORES DE CONVERSIÓN
+=============================================================================
+Se comparó la distancia del recorrido en la UNAL (Distancia 1) con la distancia real desde el borde del Sol hasta el borde de Neptuno (Distancia 2).
+
+- Distancia 1 (Recorrido UNAL): 8,543.54 Metros
+- Distancia 2 (Sol a Neptuno): 4,500,720,972 Km
+
+Para que las medidas fueran manejables (en centímetros para los tamaños y metros para las distancias), se establecieron los siguientes factores de conversión definitivos:
+- Factor para conversión de tamaños a Centímetros: 5,267.981389
+- Factor para conversión de distancias a Metros: 526,798.1389
+
+=============================================================================
+III. RESULTADOS: TAMAÑOS Y DISTANCIAS
+=============================================================================
+
+1. TAMAÑOS CELESTES (Escala en Centímetros)
+--------------------------------------------------
+- Sol: 264.371 cm
+- Mercurio: 0.926 cm
+- Venus: 2.298 cm
+- Tierra: 2.419 cm
+- Luna: 0.660 cm
+- Marte: 1.287 cm
+- Júpiter: 26.541 cm
+- Saturno: 22.107 cm
+- Urano: 9.629 cm
+- Neptuno: 9.348 cm
+- Alfa Centauri: 323.122 cm
+
+2. DISTANCIAS DEL SOL A LOS PLANETAS (Escala en Metros)
+--------------------------------------------------
+- Sol - Mercurio: 110.10 m
+- Sol - Venus: 205.01 m
+- Sol - Tierra: 284.74 m
+- Sol - Marte: 432.80 m
+- Sol - Júpiter: 1,480.64 m
+- Sol - Saturno: 2,714.51 m
+- Sol - Urano: 5,448.01 m
+- Sol - Neptuno: 8,542.17 m
+
+3. DISTANCIAS ENTRE PLANETAS (Escala en Metros)
+--------------------------------------------------
+- Mercurio - Venus: 94.91 m
+- Venus - Tierra: 79.73 m
+- Tierra - Marte: 148.06 m
+- Marte - Júpiter: 1,047.84 m
+- Júpiter - Saturno: 1,233.87 m
+- Saturno - Urano: 2,733.49 m
+- Urano - Neptuno: 3,094.16 m
+
+4. DISTANCIAS ESPECIALES (Escala en Metros)
+--------------------------------------------------
+- Luna - Tierra: 0.76 m
+- Sol - Alfa Centauri: 721,338.92 m
+
+=============================================================================
+IV. OBJETOS COTIDIANOS A ESCALA
+=============================================================================
+Para entender mejor los tamaños calculados, se asoció cada cuerpo celeste a un objeto cotidiano:
+
+- Luna (0.66 cm): Semilla de sésamo
+- Mercurio (0.92 cm): Garbanzo crudo
+- Marte (1.28 cm): Arveja
+- Venus (2.29 cm): Moneda de 200 pesos
+- Tierra (2.41 cm): Ojo humano
+- Neptuno (9.34 cm): Naranja grande
+- Urano (9.62 cm): Toronja
+- Saturno (22.10 cm): Balón de Basketball (talla 5) o de fútbol (talla 4)
+- Júpiter (26.54 cm): Frisbee
+- Sol (264.37 cm): Cúpula del OAN (Observatorio Astronómico Nacional)
+
+=============================================================================
+V. INFORMACIÓN GENERAL: SATURNO
+=============================================================================
+Saturno es el sexto planeta del Sistema Solar, un gigante gaseoso compuesto principalmente de hidrógeno y helio.
+
+Características destacadas:
+- Vientos: Alcanzan los 500 m/s en el ecuador. Presenta un gran hexágono en el polo norte (una tormenta giratoria).
+- Día y Año: Su día dura 10.7 horas y su año equivale a 29 años terrestres.
+- Lunas: Tiene 146 lunas identificadas (hasta junio de 2023). La más grande es Titán, única con atmósfera densa y lagos líquidos.
+- Densidad: Es el menos denso del Sistema Solar (flotaría en el agua).
+- Forma: Es el planeta más achatado debido a su rápida rotación y baja densidad.
+- Tormentas: Sus rayos son 1,000 veces más potentes que los de la Tierra.
+- Anillos: Compuestos de partículas de hielo y roca. Tienen entre 10 y 100 millones de años y probablemente desaparecerán en unos 300 millones de años.
+- Exploración: Visitado por Pioneer 11, Voyager 1 y 2, y la sonda Cassini.
+
+=============================================================================
+VI. CONCLUSIÓN
+=============================================================================
+El proyecto logró representar el vasto Sistema Solar en el campus de la UNAL, proporcionando una percepción manejable de sus proporciones y distancias para una persona promedio. La metodología de reducción proporcional permite calcular conversiones a unidades visibles durante un recorrido a pie. Al asociar los cuerpos celestes con puntos de referencia y objetos cotidianos, se añade un valor educacional y cultural, facilitando la comprensión de la ingente escala de los planetas en un entorno familiar.
+
+=============================================================================
+VII. REFERENCIAS
+=============================================================================
+- Rodríguez, H. (2022). El sistema solar: qué es, cómo se formó y datos principales. National Geographic.
+- Junta de Castilla y León. (s.f.). Neptuno. Educa Castilla y León.
+- Wikipedia. (2024). Luna.
+- Wikipedia. (2024). Sol.
+- Wikipedia. (2024). Alpha Centauri.
+- Instituto Nacional de Técnica Aeroespacial. (s.f.). Modelo del sistema solar.
